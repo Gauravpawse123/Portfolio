@@ -1,12 +1,21 @@
-"use client";
-
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
-import ScrollToTop from "@/components/ScrollToTop";
+import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "../styles/index.css";
+import "@/styles/index.css";
+
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import ScrollToTop from "@/components/ScrollToTop";
+import { Providers } from "./providers";
 
 const inter = Inter({ subsets: ["latin"] });
+
+export const metadata: Metadata = {
+  title: {
+    default: "Gaurav | Portfolio",
+    template: "%s | Gaurav Portfolio",
+  },
+  description: "Full Stack Developer Portfolio",
+};
 
 export default function RootLayout({
   children,
@@ -14,9 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html suppressHydrationWarning lang="en">
-      <head />
-
+    <html lang="en" suppressHydrationWarning>
       <body className={`bg-[#FCFCFC] dark:bg-black ${inter.className}`}>
         <Providers>
           <Header />
@@ -28,5 +35,3 @@ export default function RootLayout({
     </html>
   );
 }
-
-import { Providers } from "./providers";

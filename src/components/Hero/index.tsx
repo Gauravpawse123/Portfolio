@@ -20,7 +20,7 @@ const Hero = () => {
                   <h2 className="bg-clip-text bg-gradient-to-tl from-blue-600 to-violet-400 text-transparent">MERN Stack Developer</h2>
                 </div>
                 <div className="col-auto m-auto flex md:mt-2">
-                  <Image className="rounded-3xl" src="/images/me.JPG" height={350} width={350} alt="Profile"/>
+                  <Image className="rounded-xl" src="/images/photo.jpeg" height={350} width={350} alt="Profile"/>
                 </div>
               </div>
             </div>

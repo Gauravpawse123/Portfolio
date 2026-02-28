@@ -2,16 +2,26 @@ import { Skills } from "@/types/skills";
 
 const SingleSkill = ({ skills }: { skills: Skills }) => {
   const { icon, title } = skills;
+
   return (
-    <div className="w-full flex flex-wrap justify-center">
-      <div className="wow fadeInUp" data-wow-delay=".15s">
-        <div className="mb-5 h-[100px] w-[100px] rounded-md bg-primary bg-opacity-10 text-primary">
-          {icon}
-        </div>
-        <h3 className="mb-5 text-center font-bold text-black dark:text-white sm:text-sm md:text-xl lg:text-2xl xl:text-2xl">
-          {title}
-        </h3>
+    <div className="group flex flex-col items-center text-center">
+      {/* Icon Box */}
+      <div
+        className="flex h-20 w-20 
+                      items-center justify-center rounded-xl bg-primary/10 
+                      text-primary 
+                      transition-all 
+                      duration-300 
+                      group-hover:scale-110 group-hover:bg-primary/20 
+                      sm:h-24 sm:w-24"
+      >
+        {icon}
       </div>
+
+      {/* Title */}
+      <h3 className="mt-4 text-sm font-semibold text-black dark:text-white sm:text-base md:text-lg">
+        {title}
+      </h3>
     </div>
   );
 };
